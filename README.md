@@ -46,7 +46,7 @@ This project analyzes purchase order fulfillment, lead times, supplier concentra
 
 ## Dashboard Preview
 
-![inventory and stock management systemm](dashboards/executive_overview.png)
+![inventory and stock management systemm](assets/executive_overview.png)
 
 ## Data Notes & Caveats
 * The order-status breakdown evaluates **17,127** orders compared to **17,128** cleaned purchase orders in the headline summary, and **13,326** orders are reported past their expected delivery date.
