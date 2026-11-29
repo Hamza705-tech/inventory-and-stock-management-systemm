@@ -58,9 +58,9 @@ Data Notes & Caveats
 
 ## Repository Structure
 ```text
-├── .xlsm/         # excel workbook , sheets inside , overview , insights , Power Query transformations and pivot workbooks
+├── Excel workbook/         # excel workbook , sheets inside , overview , insights , Power Query transformations and pivot workbooks (.xlsm)
 datasets ai assisted macros , analysis
-├── .pbix/         # Power BI dash board
-├──.docx/          # word report
+├── Power bi dashboard/         # Power BI dash board (.pbix)
+├──word report/          # word report (.docx)
 ├── dashboards/    # dashboard screenshot
 └── README.md      # Project documentation
